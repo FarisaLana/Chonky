@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet Chonky, the neighbourhood cat. Catch up on recent adventures and browse the photo album.">
+  <meta name="theme-color" content="#FFF3C4">
+  <title>Chonky | The neighbourhood cat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Chonky home">Chonky<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#latest">Latest</a>
+        <a href="#photos">Photos</a>
+        <a href="#share">Share</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title"><span class="hero-greeting">Meet <span class="sunburst" aria-hidden="true"><i></i><i></i><i></i></span></span>Chonky</h1>
+        <p>The neighbourhood cat with a soft spot for sunny porches.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#latest">See the latest</a>
+          <a class="button button-outline" href="#share">Share a sighting</a>
+        </div>
+      </div>
+      <img class="hero-image" src="assets/images/chonky-hero.jpg" width="1448" height="1086" fetchpriority="high" alt="A brown tabby with green eyes and a white chest sitting on a sunny timber porch">
+    </section>
+
+    <div class="neighbourhood">
+      <div class="container neighbourhood-grid">
+        <section id="latest" aria-labelledby="latest-title">
+          <h2 id="latest-title">Latest from Chonky</h2>
+          <article class="latest-card">
+            <img src="assets/images/chonky-sun-nap.jpg" width="1448" height="1086" loading="lazy" alt="A tabby curled up on the porch with eyes closed and paws tucked in">
+            <div>
+              <p class="update-date"><time datetime="2025-01-26">Sun, 26 Jan 2025</time></p>
+              <h3>Sunday sunbathing</h3>
+              <p>Chonky made the most of the sunshine, claiming a warm spot on the porch for a long nap.</p>
+            </div>
+          </article>
+          <p class="photo-note">Illustrative photos and a sample sighting.</p>
+        </section>
+
+        <section id="photos" class="photos" aria-labelledby="photos-title">
+          <h2 id="photos-title">Photo album</h2>
+          <div class="filters" role="group" aria-label="Filter photos" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="sun-naps" aria-pressed="false">Sun naps</button>
+            <button type="button" data-filter="on-patrol" aria-pressed="false">On patrol</button>
+          </div>
+          <p class="sr-only" id="gallery-status" role="status"></p>
+          <div class="gallery">
+            <figure data-category="sun-naps">
+              <a href="assets/images/chonky-sun-nap.jpg" data-photo aria-label="View Sunday sunbathing">
+                <img src="assets/images/chonky-sun-nap.jpg" width="1448" height="1086" loading="lazy" alt="A tabby napping in a patch of afternoon sunshine">
+              </a>
+              <figcaption>Sunday sunbathing</figcaption>
+            </figure>
+            <figure data-category="on-patrol">
+              <a href="assets/images/chonky-on-patrol.jpg" data-photo aria-label="View A garden patrol">
+                <img src="assets/images/chonky-on-patrol.jpg" width="1448" height="1086" loading="lazy" alt="A tabby with a raised tail strolling along a leafy garden path">
+              </a>
+              <figcaption>A garden patrol</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+
+      <section class="container share-section" id="share" aria-labelledby="share-title">
+        <div class="share-card">
+          <div>
+            <h2 id="share-title">Spotted Chonky?</h2>
+            <p>Have a photo or a little story to share?</p>
+          </div>
+          <details class="share-details">
+            <summary class="button button-primary">How to share</summary>
+            <p>Share your photo or story in your neighbourhood group. A rough location such as “near the park” is plenty.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark" href="#top" aria-label="Chonky home">Chonky<span aria-hidden="true">.</span></a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="photo-dialog" aria-labelledby="photo-caption">
+    <button class="dialog-close" type="button" aria-label="Close photo" autofocus>×</button>
+    <figure>
+      <img alt="" width="1448" height="1086">
+      <figcaption id="photo-caption"></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>
